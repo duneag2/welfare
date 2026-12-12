@@ -8,7 +8,7 @@ We use randomized controlled trial data from the [International Stroke Trial (IS
 
 - **Data:** 6,241 patients with nonnegative estimated treatment benefits.
 - **Risk estimation:** T-learner (5-fold) estimates mortality risk with and without aspirin using age, blood pressure, and consciousness.
-- **Predictors:** Unrestricted predictor, logistic regression, XGBoost, and MLP.
+- **Predictors:** Unrestricted predictor (oracle-like), logistic regression, XGBoost, and MLP.
 - **Solutions:** Supervised learning (SL), performative stability (PS), performative optimality (PO), and welfare-optimal allocation (WO).
 - **Welfare objectives:** We consider four allocation rules (M1-M4) under $W_\alpha(T)$ where $\alpha \in \[0,1\]$. 
 
